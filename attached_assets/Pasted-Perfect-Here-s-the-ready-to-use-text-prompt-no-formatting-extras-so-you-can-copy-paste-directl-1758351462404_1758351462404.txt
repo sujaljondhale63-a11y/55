@@ -1,0 +1,147 @@
+Perfect 👍
+Here’s the ready-to-use text prompt (no formatting extras), so you can copy-paste directly into an AI code generator:
+
+
+---
+
+Build a full-stack Manufacturing Management Web Application with the following requirements:
+
+Authentication & User Management:
+
+Signup/Login with role-based access (Admin, Manager, Operator, Inventory Manager).
+
+JWT-based authentication in backend.
+
+Forgot password with OTP verification.
+
+User profile management (update name, email, password).
+
+
+Dashboard:
+
+Redirect to role-specific dashboard after login.
+
+Dashboard must show manufacturing orders (MOs) with filters (Planned, In Progress, Done, Cancelled).
+
+Display quick KPIs: Orders completed, in progress, delayed.
+
+Show charts for production throughput, resource utilization, and delays.
+
+
+Core Modules:
+
+1. Manufacturing Orders (MO):
+
+Create, edit, delete MOs.
+
+Fields: Product, Quantity, Deadline, Assignee.
+
+Attach Bill of Materials (BoM).
+
+Auto-generate Work Orders (WOs).
+
+Track progress by WO completion.
+
+
+
+2. Work Orders (WO):
+
+Generated automatically from MO.
+
+Assign to operators.
+
+Status: Not Started, In Progress, Paused, Completed.
+
+Operators can update status and add comments/issues.
+
+
+
+3. Work Centers:
+
+Manage machines/locations.
+
+Fields: Capacity, downtime, cost per hour.
+
+Assign WOs to Work Centers.
+
+Track utilization and downtime logs.
+
+
+
+4. Bill of Materials (BoM):
+
+Define components and operations needed per product.
+
+Auto-fetch materials when creating MO.
+
+Example: Wooden Table → Legs, Top, Screws, Varnish.
+
+
+
+5. Stock Ledger / Product Master:
+
+Track raw material movement (Stock Out).
+
+Track finished goods movement (Stock In).
+
+Real-time inventory balance.
+
+Create/edit products and stock items.
+
+
+
+
+Reports & Analytics:
+
+Generate Excel and PDF reports: production throughput, order delays, resource utilization, cost per unit.
+
+Role-based reports: Operators see their completed WOs and time spent, Managers track overall MO/WO progress, Owners see business KPIs.
+
+
+Tech Stack:
+
+Frontend: React + TailwindCSS (responsive UI).
+
+Backend: Node.js + Express.
+
+Database: MongoDB or PostgreSQL.
+
+Authentication: JWT tokens + OTP for password reset.
+
+RESTful APIs for CRUD operations (Orders, Work Orders, Stock, Reports).
+
+Export reports to Excel and PDF.
+
+
+Additional Features:
+
+Modular and scalable design (future modules like Quality Check, Maintenance).
+
+Search and filter for all main lists (MOs, WOs, Stock).
+
+Notifications for delayed orders or stock-out situations.
+
+Include seed data for products, BoM, and users.
+
+Example flow: Wooden Table production → auto-generate WOs (Assembly, Painting, Packing), deduct raw materials, add finished goods to stock.
+
+
+Delivery Expectations:
+
+Fully working full-stack app with signup/login, dashboards, and all modules.
+
+Backend with authentication and CRUD APIs.
+
+Frontend with navigation menus (left: Profile, Reports | right: Master Modules).
+
+Database schema for Users, Manufacturing Orders, Work Orders, Work Centers, Products/BoM, Stock Ledger, Reports.
+
+Include sample data for testing.
+
+
+
+---
+
+⚡ With this exact text, the AI will know to build signup + login + backend + all manufacturing features in one system.
+
+Do you want me to also add a ready-made database schema in text form (tables/collections with fields) so you can include it in the same AI request?
